@@ -1,0 +1,31 @@
+{
+  "name": "web-automation-testing",
+  "version": "1.0.0",
+  "description": "End-to-End Automated Web Testing Framework using Playwright and TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "start": "node launch.js",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "e2e",
+    "typescript",
+    "page-object-model"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.49.1",
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  }
+}
